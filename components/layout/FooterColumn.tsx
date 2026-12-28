@@ -1,19 +1,21 @@
-import Link from "next/link";
-import type { NavGroup } from "@/lib/navigation";
+import type { FooterGroup } from "@/lib/footer";
 
-export default function FooterColumn({ group }: { group: NavGroup }) {
+export default function FooterColumn({ group }: { group: FooterGroup }) {
   return (
     <div>
-      <h3 className="text-[13px] leading-none font-bold tracking-[0.65px] text-[#F6F5FB]/85">{group.label}</h3>
-      <ul className="mt-4 space-y-2.5">
-        {group.items.map((item) => (
-          <li key={item.href}>
-            <Link
-              href={item.href}
-              className="text-[14px] leading-none font-normal text-[#F6F5FB]/60 transition-colors duration-200 hover:text-white"
+      <h3 className="text-[18px] font-semibold leading-[26px] text-white">
+        {group.title}
+      </h3>
+      <span className="mt-2 block h-[3px] w-9 rounded-full bg-[#8B5CF6]" />
+      <ul className="mt-[15px] space-y-[11px]">
+        {group.links.map((link) => (
+          <li key={link.label}>
+            <a
+              href={link.href}
+              className="block text-sm leading-[17px] text-[#C9C6E0] transition-colors hover:text-white xl:whitespace-pre-line"
             >
-              {item.label}
-            </Link>
+              {link.label}
+            </a>
           </li>
         ))}
       </ul>
