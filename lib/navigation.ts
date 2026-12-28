@@ -1,3 +1,53 @@
+import type { LucideIcon } from "lucide-react";
+import {
+  LayoutGrid,
+  FileText,
+  Activity,
+  Bell,
+  Sparkles,
+  BarChart3,
+  FolderOpen,
+  BookOpen,
+  Compass,
+  Link2,
+  Key,
+  User,
+  Briefcase,
+  Users,
+  Building2,
+  Landmark,
+  Search,
+  Network,
+  RefreshCw,
+  Landmark as Bank,
+  Scale,
+  Globe,
+  Map,
+  Layers,
+  LineChart,
+  BookMarked,
+  Lightbulb,
+  Calendar,
+  FileCheck,
+  HelpCircle,
+  Book,
+  Code2,
+  Terminal,
+  Shield,
+  Lock,
+  Database,
+  Scale as Balance,
+  Eye,
+  Server,
+  FileWarning,
+  Info,
+  Target,
+  Handshake,
+  Mail,
+  Newspaper,
+  Building,
+} from "lucide-react";
+
 export type NavLink = {
   label: string;
   href: string;
@@ -9,44 +59,59 @@ export type NavGroup = {
   items: NavLink[];
 };
 
-/** Primary header navigation. Each entry with `items` renders as a dropdown. */
+/** Primary header navigation (also used by mobile). */
 export const primaryNav: NavGroup[] = [
   {
     label: "Product",
     href: "/product",
     items: [
       { label: "Research Workspace", href: "/product/research-workspace" },
-      { label: "Evidence", href: "/product/evidence" },
-      { label: "Monitoring", href: "/product/monitoring" },
-      { label: "Watchlists", href: "/product/watchlists" },
-      { label: "Alerts", href: "/product/alerts" },
-      { label: "AI Assistance", href: "/product/ai-assistance" },
+      { label: "Evidence & Provenance", href: "/product/evidence" },
+      { label: "Research Monitoring", href: "/product/monitoring" },
+      { label: "Watchlists & Alerts", href: "/product/watchlists" },
+      { label: "AI-Assisted Research", href: "/product/ai-assistance" },
       { label: "Platform Overview", href: "/product/platform-overview" },
+      { label: "How Talvrin Works", href: "/how-talvrin-works" },
     ],
   },
   {
     label: "Markets",
     href: "/markets",
     items: [
-      { label: "Global Markets", href: "/markets/global-markets" },
-      { label: "Fixed Income", href: "/markets/fixed-income" },
+      { label: "Fixed Income & Sovereign Debt", href: "/markets/fixed-income" },
       { label: "Equities", href: "/markets/equities" },
+      { label: "Funds & ETFs", href: "/markets/funds-etfs" },
+      { label: "Currencies & FX", href: "/markets/currencies-fx" },
+      { label: "Digital Assets", href: "/markets/digital-assets" },
       { label: "Macro & Economics", href: "/markets/macro-economics" },
-      { label: "Funds & Other Assets", href: "/markets/funds-other-assets" },
-      { label: "Market Coverage", href: "/markets/market-coverage" },
-      { label: "Supported Jurisdictions", href: "/markets/supported-jurisdictions" },
+      {
+        label: "Coverage & Availability",
+        href: "/markets/coverage-availability",
+      },
     ],
   },
   {
     label: "Solutions",
     href: "/solutions",
     items: [
-      { label: "Individual Investors", href: "/solutions/individual-investors" },
-      { label: "Investment Professionals", href: "/solutions/investment-professionals" },
+      {
+        label: "Self-Directed Investors",
+        href: "/solutions/individual-investors",
+      },
+      {
+        label: "Investment Professionals",
+        href: "/solutions/investment-professionals",
+      },
+      {
+        label: "Independent Researchers",
+        href: "/solutions/independent-researchers",
+      },
       { label: "Research Teams", href: "/solutions/research-teams" },
       { label: "Asset Managers", href: "/asset-managers" },
-      { label: "Wealth & Advisory Research", href: "/solutions/wealth-advisory-research" },
-      { label: "Financial Institutions", href: "/solutions/financial-institutions" },
+      {
+        label: "Wealth & Advisory Research",
+        href: "/solutions/wealth-advisory-research",
+      },
       { label: "Enterprise", href: "/solutions/enterprise" },
     ],
   },
@@ -56,10 +121,9 @@ export const primaryNav: NavGroup[] = [
     items: [
       { label: "Market Intelligence", href: "/research/market-intelligence" },
       { label: "Research Library", href: "/research/research-library" },
-      { label: "Economic Calendar", href: "/research/economic-calendar" },
-      { label: "Central Banks", href: "/central-banks" },
-      { label: "Policy & Regulation", href: "/research/policy-regulatory-intelligence" },
+      { label: "Research Guides", href: "/research-guides" },
       { label: "Market Explainers", href: "/research/market-explainers" },
+      { label: "Economic Calendar", href: "/research/economic-calendar" },
       { label: "Talvrin Methodology", href: "/research/talvrin-methodology" },
     ],
   },
@@ -67,15 +131,12 @@ export const primaryNav: NavGroup[] = [
     label: "Resources",
     href: "/resources",
     items: [
-      { label: "Help Center", href: "/resources/help-center" },
       { label: "Getting Started", href: "/resources/getting-started" },
       { label: "Documentation", href: "/resources/documentation" },
-      { label: "API & Integrations", href: "/resources/api-integrations" },
-      { label: "Research Guides", href: "/research-guides" },
-      { label: "Glossary", href: "/research/glossary" },
+      { label: "Help Center", href: "/resources/help-center" },
       { label: "FAQs", href: "/resources/faqs" },
+      { label: "API & Integrations", href: "/resources/api-integrations" },
       { label: "Release Notes", href: "/resources/release-notes" },
-      { label: "Contact Support", href: "/resources/contact-support" },
     ],
   },
   {
@@ -84,11 +145,8 @@ export const primaryNav: NavGroup[] = [
     items: [
       { label: "Trust Center", href: "/trust/trust-center" },
       { label: "Evidence Standards", href: "/trust/evidence-standards" },
-      { label: "Data Sources", href: "/trust/data-sources" },
-      { label: "Data Rights", href: "/trust/data-rights" },
       { label: "Security", href: "/trust/security" },
       { label: "Privacy", href: "/trust/privacy" },
-      { label: "Global Data Governance", href: "/trust/global-data-governance" },
       { label: "AI Principles", href: "/trust/ai-principles" },
       { label: "Service Status", href: "/trust/service-status" },
     ],
@@ -98,78 +156,65 @@ export const primaryNav: NavGroup[] = [
     href: "/company",
     items: [
       { label: "About Talvrin", href: "/about-talvrin" },
-      { label: "About Zoiko Markets", href: "/company/about-zoiko-markets" },
-      { label: "Zoiko Financial Group", href: "/zoiko-financial-group" },
-      { label: "Leadership", href: "/leadership" },
+      { label: "Mission & Vision", href: "/company/mission-vision" },
       { label: "Careers", href: "/careers" },
-      { label: "Newsroom", href: "/company/newsroom" },
-      { label: "Press & Media", href: "/company/press-media" },
       { label: "Contact", href: "/company/contact" },
+      { label: "Partnerships", href: "/connect/partnerships" },
+      { label: "Media Inquiries", href: "/company/press-media" },
     ],
   },
 ];
 
+export type MegaMenuItem = {
+  title: string;
+  href: string;
+  icon?: LucideIcon;
+};
+
 export type MegaMenuColumn = {
   heading: string;
-  items: { title: string; description: string; href: string }[];
+  items: MegaMenuItem[];
+};
+
+export type MegaMenuPromo = {
+  src: string;
+  alt?: string;
+  title: string;
+  ctaLabel: string;
+  ctaHref: string;
 };
 
 export type MegaMenuContent = {
   columns: MegaMenuColumn[];
-  cta: { label: string; href: string };
-  /** Overrides the shared menuImage for this dropdown. */
-  image?: { src: string; alt: string };
+  promo: MegaMenuPromo;
 };
 
-/** Shared decorative image shown on the right of every header mega menu. */
-export const menuImage = { src: "/images/menu/Frame%203.png", alt: "" };
-
-/** Rich mega-menu content for the header dropdowns, keyed by primaryNav label. */
+/** Rich mega-menu content keyed by primaryNav label. Images: /navbar/1.png … 7.png */
 export const megaMenus: Record<string, MegaMenuContent> = {
   Product: {
     columns: [
       {
-        heading: "Core Workflow",
+        heading: "Core Platform",
         items: [
-          {
-            title: "Product Overview",
-            description: "What Talvrin does and how the evidence workflow fits together.",
-            href: "/product/overview",
-          },
           {
             title: "Research Workspace",
-            description: "Question-led research with source-linked context.",
             href: "/product/research-workspace",
+            icon: LayoutGrid,
           },
           {
-            title: "Evidence",
-            description: "Inspect provenance, source context and evidence relationships.",
+            title: "Evidence & Provenance",
             href: "/product/evidence",
+            icon: FileText,
           },
           {
-            title: "Monitoring",
-            description: "Keep research connected to meaningful evidence changes.",
+            title: "Research Monitoring",
             href: "/product/monitoring",
+            icon: Activity,
           },
-        ],
-      },
-      {
-        heading: "Work Management",
-        items: [
           {
-            title: "Watchlists",
-            description: "Persistent research universes and evidence-change alerts.",
+            title: "Watchlists & Alerts",
             href: "/product/watchlists",
-          },
-          {
-            title: "Saved Research",
-            description: "Return to saved research objects and preserved evidence states.",
-            href: "/saved-research",
-          },
-          {
-            title: "How Talvrin Works",
-            description: "From question to evidence to monitored view.",
-            href: "/how-talvrin-works",
+            icon: Bell,
           },
         ],
       },
@@ -177,211 +222,370 @@ export const megaMenus: Record<string, MegaMenuContent> = {
         heading: "Intelligence",
         items: [
           {
-            title: "AI Assistance",
-            description: "How AI helps navigate evidence without becoming the authority.",
+            title: "AI-Assisted Research",
             href: "/product/ai-assistance",
+            icon: Sparkles,
           },
           {
-            title: "Source Intelligence",
-            description: "How source context and provenance support research.",
-            href: "/product/source-intelligence",
+            title: "Financial Analytics",
+            href: "/product/financial-analytics",
+            icon: BarChart3,
           },
           {
-            title: "Change Detection",
-            description: "How Talvrin identifies meaningful evidence changes.",
-            href: "/product/change-detection",
+            title: "Saved Research & Projects",
+            href: "/saved-research",
+            icon: FolderOpen,
+          },
+          {
+            title: "Research Methodology",
+            href: "/research/talvrin-methodology",
+            icon: BookOpen,
+          },
+        ],
+      },
+      {
+        heading: "Get Started",
+        items: [
+          {
+            title: "Platform Overview",
+            href: "/product/platform-overview",
+            icon: Compass,
+          },
+          {
+            title: "How Talvrin Works",
+            href: "/how-talvrin-works",
+            icon: Link2,
+          },
+          {
+            title: "Request Access",
+            href: "/connect/request-access",
+            icon: Key,
           },
         ],
       },
     ],
-    cta: { label: "Explore the Product", href: "/product/platform-overview" },
+    promo: {
+      src: "/navbar/1.png",
+      alt: "Platform overview",
+      title: "See the evidence. Before you trust the view.",
+      ctaLabel: "Platform Overview",
+      ctaHref: "/product/platform-overview",
+    },
   },
+
   Markets: {
     columns: [
+      {
+        heading: "Asset Classes",
+        items: [
+          {
+            title: "Fixed Income & Sovereign Debt",
+            href: "/markets/fixed-income",
+            icon: Landmark,
+          },
+          {
+            title: "Equities",
+            href: "/markets/equities",
+            icon: LineChart,
+          },
+          {
+            title: "Funds & ETFs",
+            href: "/markets/funds-etfs",
+            icon: Layers,
+          },
+          {
+            title: "Currencies & FX",
+            href: "/markets/currencies-fx",
+            icon: RefreshCw,
+          },
+          {
+            title: "Digital Assets",
+            href: "/markets/digital-assets",
+            icon: Network,
+          },
+        ],
+      },
+      {
+        heading: "Economic Intelligence",
+        items: [
+          {
+            title: "Macro & Economics",
+            href: "/markets/macro-economics",
+            icon: BarChart3,
+          },
+          {
+            title: "Central Banks",
+            href: "/markets/central-banks",
+            icon: Bank,
+          },
+          {
+            title: "Policy & Regulation",
+            href: "/markets/policy-regulation",
+            icon: Scale,
+          },
+        ],
+      },
       {
         heading: "Coverage",
         items: [
           {
-            title: "Market Coverage",
-            description: "Canonical released-coverage matrix and market status.",
-            href: "/markets/market-coverage",
+            title: "Global Markets",
+            href: "/markets/global-markets",
+            icon: Globe,
           },
           {
-            title: "Fixed Income",
-            description: "Supported sovereign and other debt-market coverage.",
-            href: "/markets/fixed-income",
+            title: "Coverage & Availability",
+            href: "/markets/coverage-availability",
+            icon: Map,
           },
           {
-            title: "Equities",
-            description: "Supported public-company market coverage.",
-            href: "/markets/equities",
-          },
-          {
-            title: "Macro & Economics",
-            description: "Economic releases, policy and macro evidence.",
-            href: "/markets/macro-economics",
-          },
-        ],
-      },
-      {
-        heading: "Initial Deep Coverage",
-        items: [
-          {
-            title: "U.S. Treasuries",
-            description: "Deep-coverage market page with explicit status.",
-            href: "/markets/us-treasuries",
-          },
-          {
-            title: "U.K. Gilts",
-            description: "Deep-coverage market page with explicit status.",
-            href: "/markets/uk-gilts",
-          },
-          {
-            title: "German Bunds",
-            description: "Deep-coverage U.K. Eurozone sovereign benchmark with explicit status.",
-            href: "/markets/german-bunds",
-          },
-          {
-            title: "Japanese Government Bonds",
-            description: "Deep-coverage Japanese sovereign benchmark with explicit status.",
-            href: "/markets/japanese-government-bonds",
-          },
-        ],
-      },
-      {
-        heading: "Source Universe",
-        items: [
-          {
-            title: "Central Banks",
-            description: "Supported monetary-policy institutions and evidence.",
-            href: "/markets/central-banks",
-          },
-          {
-            title: "Regulators",
-            description: "Supported public-market regulatory evidence.",
-            href: "/markets/regulators",
-          },
-          {
-            title: "Economic Statistics",
-            description: "Official statistical releases and supporting context.",
-            href: "/economic-statistics",
-          },
-          {
-            title: "Public Companies",
-            description: "Issuer disclosures and supported company evidence.",
-            href: "/markets/public-companies",
+            title: "Supported Jurisdictions",
+            href: "/markets/supported-jurisdictions",
+            icon: Building,
           },
         ],
       },
     ],
-    cta: { label: "View Market Coverage", href: "/markets/market-coverage" },
-    image: { src: "/images/menu/menu-markets-world-map.webp", alt: "" },
+    promo: {
+      src: "/navbar/2.png",
+      alt: "Global markets coverage",
+      title: "One evidence architecture. Global public markets.",
+      ctaLabel: "Coverage & Availability",
+      ctaHref: "/markets/coverage-availability",
+    },
   },
+
   Solutions: {
     columns: [
       {
-        heading: "Investors & Professionals",
+        heading: "Individuals",
         items: [
           {
-            title: "Individual Investors",
-            description: "Evidence-led research for serious self-directed investors.",
+            title: "Self-Directed Investors",
             href: "/solutions/individual-investors",
+            icon: User,
           },
           {
             title: "Investment Professionals",
-            description: "Source-linked research and monitoring for professional workflows.",
             href: "/solutions/investment-professionals",
+            icon: Briefcase,
           },
           {
-            title: "Research Teams",
-            description: "Shared, repeatable evidence and monitoring workflows.",
-            href: "/solutions/research-teams",
+            title: "Independent Researchers",
+            href: "/solutions/independent-researchers",
+            icon: Search,
           },
         ],
       },
       {
-        heading: "Institutions",
+        heading: "Organizations",
         items: [
           {
+            title: "Research Teams",
+            href: "/solutions/research-teams",
+            icon: Users,
+          },
+          {
             title: "Asset Managers",
-            description: "Research workflows for asset-management teams.",
             href: "/asset-managers",
+            icon: Building2,
           },
           {
             title: "Wealth & Advisory Research",
-            description: "Evidence infrastructure for research supporting advisory teams.",
             href: "/solutions/wealth-advisory-research",
+            icon: Landmark,
           },
           {
             title: "Financial Institutions",
-            description: "Governed evidence and research capabilities for institutions.",
             href: "/solutions/financial-institutions",
+            icon: Bank,
           },
           {
             title: "Enterprise",
-            description: "Enterprise access, controls, integrations and commercial inquiry.",
             href: "/solutions/enterprise",
+            icon: Building,
+          },
+        ],
+      },
+      {
+        heading: "Workflows",
+        items: [
+          {
+            title: "Source Verification",
+            href: "/solutions/source-verification",
+            icon: FileCheck,
+          },
+          {
+            title: "Cross-Market Research",
+            href: "/solutions/cross-market-research",
+            icon: Network,
+          },
+          {
+            title: "Continuous Monitoring",
+            href: "/solutions/continuous-monitoring",
+            icon: Activity,
           },
         ],
       },
     ],
-    cta: { label: "Find Your Talvrin Workflow", href: "/solutions" },
+    promo: {
+      src: "/navbar/3.png",
+      alt: "Built for people who need to know why",
+      title: "Built for people who need to know why.",
+      ctaLabel: "Request Access",
+      ctaHref: "/connect/request-access",
+    },
   },
+
   Research: {
     columns: [
       {
-        heading: "Intelligence",
+        heading: "Research Content",
         items: [
           {
             title: "Market Intelligence",
-            description: "Current evidence-led public-market intelligence.",
             href: "/research/market-intelligence",
+            icon: LineChart,
           },
           {
             title: "Research Library",
-            description: "Browse published Talvrin research by topic, market and entity.",
             href: "/research/research-library",
+            icon: BookMarked,
           },
           {
-            title: "Economic Calendar",
-            description: "Upcoming and released economic events with source context.",
-            href: "/research/economic-calendar",
+            title: "Research Guides",
+            href: "/research-guides",
+            icon: BookOpen,
           },
           {
-            title: "Policy & Regulatory Intelligence",
-            description: "Public policy and regulatory evidence affecting markets.",
-            href: "/research/policy-regulatory-intelligence",
+            title: "Market Explainers",
+            href: "/research/market-explainers",
+            icon: Lightbulb,
           },
         ],
       },
+      {
+        heading: "Markets & Policy",
+        items: [
+          {
+            title: "Economic Calendar",
+            href: "/research/economic-calendar",
+            icon: Calendar,
+          },
+          {
+            title: "Central Bank Research",
+            href: "/research/central-bank-research",
+            icon: Bank,
+          },
+          {
+            title: "Policy Research",
+            href: "/research/policy-regulatory-intelligence",
+            icon: Scale,
+          },
+        ],
+      },
+      {
+        heading: "Research Standards",
+        items: [
+          {
+            title: "Talvrin Methodology",
+            href: "/research/talvrin-methodology",
+            icon: BookOpen,
+          },
+          {
+            title: "Research Updates",
+            href: "/research/research-updates",
+            icon: RefreshCw,
+          },
+        ],
+      },
+    ],
+    promo: {
+      src: "/navbar/4.png",
+      alt: "Research library",
+      title: "Understand the markets behind the evidence.",
+      ctaLabel: "Research Library",
+      ctaHref: "/research/research-library",
+    },
+  },
+
+  Resources: {
+    columns: [
       {
         heading: "Learn",
         items: [
           {
-            title: "Market Explainers",
-            description: "Clear explanations of market concepts and evidence.",
-            href: "/research/market-explainers",
+            title: "Getting Started",
+            href: "/resources/getting-started",
+            icon: Compass,
           },
           {
-            title: "Talvrin Methodology",
-            description: "How Talvrin constructs and presents research.",
-            href: "/research/talvrin-methodology",
+            title: "Documentation",
+            href: "/resources/documentation",
+            icon: FileText,
           },
           {
-            title: "Source Methodology",
-            description: "How sources are classified, verified and contextualized.",
-            href: "/research/source-methodology",
+            title: "Knowledge Base",
+            href: "/resources/knowledge-base",
+            icon: Book,
           },
           {
             title: "Glossary",
-            description: "Definitions for markets, evidence and product terminology.",
             href: "/research/glossary",
+            icon: BookOpen,
+          },
+        ],
+      },
+      {
+        heading: "Support",
+        items: [
+          {
+            title: "Help Center",
+            href: "/resources/help-center",
+            icon: HelpCircle,
+          },
+          {
+            title: "FAQs",
+            href: "/resources/faqs",
+            icon: Info,
+          },
+          {
+            title: "Contact Support",
+            href: "/resources/contact-support",
+            icon: Mail,
+          },
+          {
+            title: "Release Notes",
+            href: "/resources/release-notes",
+            icon: Newspaper,
+          },
+        ],
+      },
+      {
+        heading: "Technical Resources",
+        items: [
+          {
+            title: "API & Integrations",
+            href: "/resources/api-integrations",
+            icon: Code2,
+          },
+          {
+            title: "Developer Documentation",
+            href: "/resources/developer-documentation",
+            icon: Terminal,
           },
         ],
       },
     ],
-    cta: { label: "Explore Research", href: "/research/research-library" },
+    promo: {
+      src: "/navbar/5.png",
+      alt: "FAQs",
+      title: "Frequently asked, answered first.",
+      ctaLabel: "FAQs",
+      ctaHref: "/resources/faqs",
+    },
   },
+
   Trust: {
     columns: [
       {
@@ -389,157 +593,145 @@ export const megaMenus: Record<string, MegaMenuContent> = {
         items: [
           {
             title: "Trust Center",
-            description: "Single entry point for Talvrin's trust model.",
             href: "/trust/trust-center",
+            icon: Shield,
           },
           {
             title: "Evidence Standards",
-            description: "How evidence is sourced, classified and presented.",
             href: "/trust/evidence-standards",
+            icon: FileCheck,
           },
           {
             title: "Data Sources",
-            description: "High-level source categories and sourcing principles.",
             href: "/trust/data-sources",
+            icon: Database,
           },
           {
             title: "Data Rights",
-            description: "How rights, licensing and permitted use are governed.",
             href: "/trust/data-rights",
+            icon: Scale,
           },
         ],
       },
       {
-        heading: "Security & Governance",
+        heading: "Governance",
         items: [
           {
             title: "Security",
-            description: "Security controls and assurance posture appropriate for public disclosure.",
             href: "/trust/security",
+            icon: Lock,
           },
           {
             title: "Privacy",
-            description: "Talvrin privacy information and user-data principles.",
             href: "/trust/privacy",
+            icon: Eye,
           },
           {
             title: "Global Data Governance",
-            description: "Jurisdiction, regional execution and governance approach.",
             href: "/trust/global-data-governance",
+            icon: Globe,
           },
           {
             title: "AI Principles",
-            description: "AI boundaries, provenance and human-verification expectations.",
             href: "/trust/ai-principles",
+            icon: Sparkles,
           },
+        ],
+      },
+      {
+        heading: "Operations",
+        items: [
           {
             title: "Service Status",
-            description: "Operational status when a real status service exists.",
             href: "/trust/service-status",
+            icon: Server,
+          },
+          {
+            title: "Compliance & Disclosures",
+            href: "/trust/compliance-disclosures",
+            icon: FileWarning,
           },
         ],
       },
     ],
-    cta: { label: "Open Trust Center", href: "/trust/trust-center" },
+    promo: {
+      src: "/navbar/6.png",
+      alt: "Trust Center",
+      title: "Global intelligence requires global-grade controls.",
+      ctaLabel: "Trust Center",
+      ctaHref: "/trust/trust-center",
+    },
   },
-  Resources: {
-    columns: [
-      {
-        heading: "Get Started",
-        items: [
-          {
-            title: "Help Center",
-            description: "Support content for common product and account questions.",
-            href: "/resources/help-center",
-          },
-          {
-            title: "Getting Started",
-            description: "First-use guidance for new Talvrin users.",
-            href: "/resources/getting-started",
-          },
-          {
-            title: "Research Guides",
-            description: "Practical guides for evidence-led research workflows.",
-            href: "/research-guides",
-          },
-        ],
-      },
-      {
-        heading: "Documentation",
-        items: [
-          {
-            title: "Documentation",
-            description: "Public product and technical documentation.",
-            href: "/resources/documentation",
-          },
-          {
-            title: "API & Integrations",
-            description: "Developer resources only when externally available.",
-            href: "/resources/api-integrations",
-          },
-          {
-            title: "Release Notes",
-            description: "Product changes, additions and relevant deprecations.",
-            href: "/resources/release-notes",
-          },
-          {
-            title: "Contact Support",
-            description: "Route to support without exposing private account data.",
-            href: "/resources/contact-support",
-          },
-        ],
-      },
-    ],
-    cta: { label: "Browse Resources", href: "/resources/help-center" },
-  },
+
   Company: {
     columns: [
       {
-        heading: "Company",
+        heading: "About",
         items: [
           {
             title: "About Talvrin",
-            description: "Company, category and product purpose.",
             href: "/about-talvrin",
+            icon: Info,
           },
           {
-            title: "Leadership",
-            description: "Approved leadership information.",
-            href: "/leadership",
+            title: "Mission & Vision",
+            href: "/company/mission-vision",
+            icon: Target,
           },
           {
-            title: "Careers",
-            description: "Open roles and Talvrin employment information.",
-            href: "/careers",
+            title: "Our Approach",
+            href: "/company/our-approach",
+            icon: Compass,
           },
         ],
       },
       {
-        heading: "News & Contact",
+        heading: "Organization",
         items: [
           {
-            title: "Newsroom",
-            description: "Official announcements and media resources.",
-            href: "/company/newsroom",
+            title: "Governance",
+            href: "/company/governance",
+            icon: Balance,
           },
+          {
+            title: "Careers",
+            href: "/careers",
+            icon: Briefcase,
+          },
+        ],
+      },
+      {
+        heading: "Engage",
+        items: [
           {
             title: "Contact",
-            description: "General, media, partnership and enterprise contact routes.",
             href: "/company/contact",
+            icon: Mail,
           },
           {
-            title: "Legal & Policies",
-            description: "Canonical index of public legal and policy documents.",
-            href: "/company/legal",
+            title: "Partnerships",
+            href: "/connect/partnerships",
+            icon: Handshake,
+          },
+          {
+            title: "Media Inquiries",
+            href: "/company/press-media",
+            icon: Newspaper,
           },
         ],
       },
     ],
-    cta: { label: "About Talvrin", href: "/about-talvrin" },
+    promo: {
+      src: "/navbar/7.png",
+      alt: "About Talvrin",
+      title: "The evidence layer for global public markets.",
+      ctaLabel: "About Talvrin",
+      ctaHref: "/about-talvrin",
+    },
   },
 };
 
-/** Footer column groups (first row mirrors the primary nav, second row adds site-wide utility links). */
+/** Footer data (unchanged structure, kept for completeness) */
 export const footerNav: NavGroup[] = [
   ...primaryNav,
   {
@@ -563,7 +755,10 @@ export const footerNav: NavGroup[] = [
       { label: "Help Center", href: "/support/help-center" },
       { label: "Contact Support", href: "/support/contact-support" },
       { label: "Account Support", href: "/support/account-support" },
-      { label: "Accessibility Support", href: "/support/accessibility-support" },
+      {
+        label: "Accessibility Support",
+        href: "/support/accessibility-support",
+      },
       { label: "Report a Problem", href: "/support/report-a-problem" },
       { label: "System Status", href: "/support/system-status" },
       { label: "Security Contact", href: "/security-contact" },
@@ -592,9 +787,15 @@ export const footerNav: NavGroup[] = [
       { label: "Cookie Notice", href: "/legal/cookie-notice" },
       { label: "Acceptable Use", href: "/legal/acceptable-use" },
       { label: "Accessibility", href: "/legal/accessibility" },
-      { label: "Data Processing Addendum", href: "/legal/data-processing-addendum" },
+      {
+        label: "Data Processing Addendum",
+        href: "/legal/data-processing-addendum",
+      },
       { label: "AI Terms", href: "/legal/ai-terms" },
-      { label: "Data & Market Information Terms", href: "/legal/data-market-information-terms" },
+      {
+        label: "Data & Market Information Terms",
+        href: "/legal/data-market-information-terms",
+      },
       { label: "Legal Notices", href: "/legal/legal-notices" },
     ],
   },
@@ -607,7 +808,10 @@ export const footerNav: NavGroup[] = [
       { label: "Enterprise Enquiries", href: "/connect/enterprise-enquiries" },
       { label: "Press Enquiries", href: "/connect/press-enquiries" },
       { label: "Partnerships", href: "/connect/partnerships" },
-      { label: "Data Provider Enquiries", href: "/connect/data-provider-enquiries" },
+      {
+        label: "Data Provider Enquiries",
+        href: "/connect/data-provider-enquiries",
+      },
       { label: "Careers", href: "/careers" },
     ],
   },

@@ -9,6 +9,7 @@ import { LinkButton } from "../ui/Button";
 import NavDropdown from "./NavDropdown";
 import MegaMenuPanel from "./MegaMenuPanel";
 import MobileNav from "./MobileNav";
+import TopBar from "./TopBar";
 
 export default function Header() {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
@@ -16,6 +17,8 @@ export default function Header() {
 
   return (
     <>
+      <TopBar />
+
       <header
         className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur"
         onMouseLeave={() => setOpenGroup(null)}
@@ -30,7 +33,11 @@ export default function Header() {
                 group={group}
                 isOpen={openGroup === group.label}
                 onOpen={() => setOpenGroup(group.label)}
-                onToggle={() => setOpenGroup((current) => (current === group.label ? null : group.label))}
+                onToggle={() =>
+                  setOpenGroup((current) =>
+                    current === group.label ? null : group.label,
+                  )
+                }
               />
             ))}
           </nav>
@@ -47,7 +54,7 @@ export default function Header() {
               <LinkButton href="/sign-in" variant="ghost">
                 Sign In
               </LinkButton>
-              <LinkButton href="/connect/request-access" variant="primary">
+              <LinkButton href="/connect/request-access" variant="brand">
                 Request Access
               </LinkButton>
             </div>
