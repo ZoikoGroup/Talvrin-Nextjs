@@ -15,7 +15,7 @@ const destinations: Destination[] = [
   {
     title: "Contact Support",
     body: "General support routing for issues that are not account-specific.",
-    href: "/support/contact-support",
+    href: "/resources/contact-support",
   },
   {
     title: "Accessibility Support",

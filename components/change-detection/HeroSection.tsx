@@ -53,7 +53,7 @@ export default function HeroSection() {
             delay={0.3}
             className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4"
           >
-            <LinkButton href="/product/how-talvrin-works" variant="onDark" className="px-7 py-[15px]">
+            <LinkButton href="/how-talvrin-works" variant="onDark" className="px-7 py-[15px]">
               See How Talvrin Works →
             </LinkButton>
             <Link

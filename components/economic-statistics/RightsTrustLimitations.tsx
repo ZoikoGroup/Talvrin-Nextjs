@@ -14,13 +14,13 @@ const cards = [
     title: "AI is assistive, not authoritative",
     body: "AI may help discover, summarize or compare statistical evidence. Generated interpretation is always labeled separately from the underlying official source.",
     cta: "AI Principles",
-    href: "/ai-principles",
+    href: "/trust/ai-principles",
   },
   {
     title: "Access follows source licensing",
     body: "Display, download and export rights depend on each source's license. A visible record does not imply unrestricted redistribution rights.",
     cta: "Data Rights",
-    href: "/data-rights",
+    href: "/trust/data-rights",
   },
   {
     title: "Global ambition ≠ universal coverage",

@@ -15,7 +15,7 @@ export default function FinalCtaSection() {
             And know where to look when that evidence changes.
           </p>
           <div className="flex flex-col items-center gap-3 pt-1 sm:flex-row">
-            <LinkButton href="/product/platform-overview" variant="onDark">
+            <LinkButton href="/product/overview" variant="onDark">
               Explore the Platform
             </LinkButton>
             <Link

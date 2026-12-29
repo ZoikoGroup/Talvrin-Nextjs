@@ -55,7 +55,7 @@ export default function SavedResearchHandoffSection() {
 
           <Reveal delay={0.3}>
             <Link
-              href="/product/saved-research"
+              href="/saved-research"
               className="mt-8 inline-block text-sm font-semibold text-accent-violet transition-colors hover:text-brand"
             >
               Explore Saved Research →

@@ -70,7 +70,7 @@ export const primaryNav: NavGroup[] = [
       { label: "Research Monitoring", href: "/product/monitoring" },
       { label: "Watchlists & Alerts", href: "/product/watchlists" },
       { label: "AI-Assisted Research", href: "/product/ai-assistance" },
-      { label: "Platform Overview", href: "/product/platform-overview" },
+      { label: "Platform Overview", href: "/product/overview" },
       { label: "How Talvrin Works", href: "/how-talvrin-works" },
     ],
   },
@@ -80,13 +80,13 @@ export const primaryNav: NavGroup[] = [
     items: [
       { label: "Fixed Income & Sovereign Debt", href: "/markets/fixed-income" },
       { label: "Equities", href: "/markets/equities" },
-      { label: "Funds & ETFs", href: "/markets/funds-etfs" },
+      { label: "Funds & ETFs", href: "/markets/funds-other-assets" },
       { label: "Currencies & FX", href: "/markets/currencies-fx" },
       { label: "Digital Assets", href: "/markets/digital-assets" },
       { label: "Macro & Economics", href: "/markets/macro-economics" },
       {
         label: "Coverage & Availability",
-        href: "/markets/coverage-availability",
+        href: "/markets/market-coverage",
       },
     ],
   },
@@ -248,7 +248,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
         items: [
           {
             title: "Platform Overview",
-            href: "/product/platform-overview",
+            href: "/product/overview",
             icon: Compass,
           },
           {
@@ -269,7 +269,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
       alt: "Platform overview",
       title: "See the evidence. Before you trust the view.",
       ctaLabel: "Platform Overview",
-      ctaHref: "/product/platform-overview",
+      ctaHref: "/product/overview",
     },
   },
 
@@ -290,7 +290,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
           },
           {
             title: "Funds & ETFs",
-            href: "/markets/funds-etfs",
+            href: "/markets/funds-other-assets",
             icon: Layers,
           },
           {
@@ -315,12 +315,12 @@ export const megaMenus: Record<string, MegaMenuContent> = {
           },
           {
             title: "Central Banks",
-            href: "/markets/central-banks",
+            href: "/markets-central-banks",
             icon: Bank,
           },
           {
             title: "Policy & Regulation",
-            href: "/markets/policy-regulation",
+            href: "/markets/regulators",
             icon: Scale,
           },
         ],
@@ -335,7 +335,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
           },
           {
             title: "Coverage & Availability",
-            href: "/markets/coverage-availability",
+            href: "/markets/market-coverage",
             icon: Map,
           },
           {
@@ -351,7 +351,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
       alt: "Global markets coverage",
       title: "One evidence architecture. Global public markets.",
       ctaLabel: "Coverage & Availability",
-      ctaHref: "/markets/coverage-availability",
+      ctaHref: "/markets/market-coverage",
     },
   },
 
@@ -474,7 +474,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
           },
           {
             title: "Central Bank Research",
-            href: "/research/central-bank-research",
+            href: "/central-banks",
             icon: Bank,
           },
           {
@@ -753,7 +753,7 @@ export const footerNav: NavGroup[] = [
     href: "/support",
     items: [
       { label: "Help Center", href: "/support/help-center" },
-      { label: "Contact Support", href: "/support/contact-support" },
+      { label: "Contact Support", href: "/resources/contact-support" },
       { label: "Account Support", href: "/support/account-support" },
       {
         label: "Accessibility Support",

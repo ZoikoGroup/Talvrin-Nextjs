@@ -49,7 +49,7 @@ export default function HeroSection() {
               Browse help topics
             </a>
             <Link
-              href="/support/contact-support"
+              href="/resources/contact-support"
               className="text-center text-[15px] font-semibold text-white/75 transition-colors hover:text-white"
             >
               or Contact Support →

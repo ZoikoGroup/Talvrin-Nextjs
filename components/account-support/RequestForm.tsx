@@ -155,7 +155,7 @@ function RequestFormBody({
         >
           Account requests can&apos;t be sent from this build yet — nothing was submitted. Please
           use{" "}
-          <a href="/support/contact-support" className="font-semibold underline underline-offset-2">
+          <a href="/resources/contact-support" className="font-semibold underline underline-offset-2">
             Contact Support
           </a>{" "}
           in the meantime.

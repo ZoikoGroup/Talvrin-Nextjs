@@ -20,13 +20,13 @@ export default function FinalCta() {
         </Reveal>
 
         <Reveal delay={0.2} className="mt-7 flex flex-wrap items-center justify-center gap-4">
-          <LinkButton href="/markets" variant="primary">
+          <LinkButton href="/markets/global-markets" variant="primary">
             Browse the Institution Registry
           </LinkButton>
           <LinkButton href="/request-access" variant="secondary">
             Request Access
           </LinkButton>
-          <LinkButton href="/markets" variant="ghost">
+          <LinkButton href="/markets/market-coverage" variant="ghost">
             View Market Coverage
           </LinkButton>
         </Reveal>

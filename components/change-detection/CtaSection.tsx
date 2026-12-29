@@ -25,7 +25,7 @@ export default function CtaSection() {
           delay={0.2}
           className="mt-8 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-4"
         >
-          <LinkButton href="/product/how-talvrin-works" variant="primary" className="px-7 py-[15px]">
+          <LinkButton href="/how-talvrin-works" variant="primary" className="px-7 py-[15px]">
             Learn the Workflow
           </LinkButton>
           <Link

@@ -15,7 +15,7 @@ const destinations = [
     title: "Saved Research",
     body: "Preserves the source context attached to an authored research view.",
     cta: "Open Saved Research",
-    href: "/product/saved-research",
+    href: "/saved-research",
   },
   {
     title: "Monitoring",

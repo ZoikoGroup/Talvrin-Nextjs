@@ -17,7 +17,7 @@ export default function ResearchGuidesCTA() {
               Source Methodology
             </Link>
             <span className="text-[rgba(23,19,53,0.2)]">·</span>
-            <Link href="/resources/glossary" className="text-[#6c5ce7] hover:underline">
+            <Link href="/research/glossary" className="text-[#6c5ce7] hover:underline">
               Glossary
             </Link>
             <span className="text-[rgba(23,19,53,0.2)]">·</span>
