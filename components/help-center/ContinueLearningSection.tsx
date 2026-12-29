@@ -39,7 +39,7 @@ const resources: ResourceItem[] = [
         Definitions for Talvrin and market-<br className="hidden md:inline" />research terms.
       </>
     ),
-    href: "/resources/glossary",
+    href: "/research/glossary",
   },
   {
     title: "Release Notes",

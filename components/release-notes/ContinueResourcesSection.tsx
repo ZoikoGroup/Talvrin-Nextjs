@@ -24,7 +24,7 @@ const resources = [
   {
     title: "Glossary",
     body: "Definitions for Talvrin and market-research terms.",
-    href: "/resources/glossary",
+    href: "/research/glossary",
   },
 ];
 

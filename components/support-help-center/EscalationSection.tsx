@@ -24,7 +24,7 @@ export default function EscalationSection() {
           </p>
 
           <div className="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center">
-            <LinkButton href="/support/contact-support" variant="onDark" className="px-7 py-[15px] text-base">
+            <LinkButton href="/resources/contact-support" variant="onDark" className="px-7 py-[15px] text-base">
               Contact Support
             </LinkButton>
             <button

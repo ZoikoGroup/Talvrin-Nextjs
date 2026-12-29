@@ -44,7 +44,7 @@ const routes = [
     description:
       "Official statistical releases and\nsupporting context.",
     cta: "View Economic Statistics →",
-    href: "/markets/economic-statistics",
+    href: "/economic-statistics",
   },
 ];
 

@@ -8,7 +8,7 @@ const routes = [
   {
     title: "Macro & Economics",
     body: "Economic releases, policy and macro evidence adjacent to statistical sources.",
-    href: "/markets",
+    href: "/markets/macro-economics",
     cta: "View Macro & Economics",
   },
   {
@@ -26,13 +26,13 @@ const routes = [
   {
     title: "Global Markets",
     body: "Cross-market research connected to economic evidence.",
-    href: "/markets",
+    href: "/markets/global-markets",
     cta: "View Global Markets",
   },
   {
     title: "Economic Calendar",
     body: "Scheduled and released macroeconomic events with timing and provenance.",
-    href: "/markets",
+    href: "/research/economic-calendar",
     cta: "View Economic Calendar",
   },
   {

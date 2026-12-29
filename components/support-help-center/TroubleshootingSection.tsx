@@ -36,7 +36,7 @@ const scenarios: Scenario[] = [
   {
     title: "Needs human help",
     body: "If self-service guidance doesn't resolve the issue, contact support directly.",
-    link: { label: "Contact Support", href: "/support/contact-support" },
+    link: { label: "Contact Support", href: "/resources/contact-support" },
   },
 ];
 

@@ -37,7 +37,7 @@ export default function SavedResearchSection() {
 
         <Reveal delay={0.3}>
           <Link
-            href="/product/saved-research"
+            href="/saved-research"
             className="mt-8 inline-block text-sm font-semibold text-accent-violet transition-colors hover:text-brand"
           >
             Learn About Saved Research →

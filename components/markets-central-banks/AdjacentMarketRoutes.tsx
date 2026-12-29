@@ -26,7 +26,7 @@ const routes = [
   {
     title: "Macro & Economics",
     body: "Economic releases, policy and macro evidence adjacent to central-bank decisions.",
-    href: "/markets",
+    href: "/markets/macro-economics",
     cta: "View Macro & Economics",
   },
   {

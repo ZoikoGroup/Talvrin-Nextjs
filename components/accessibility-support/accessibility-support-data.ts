@@ -1,7 +1,7 @@
 export const ROUTES = {
   accountSupport: "/support/account-support",
   helpCenter: "/support/help-center",
-  contactSupport: "/support/contact-support",
+  contactSupport: "/resources/contact-support",
 };
 
 const IMAGE_DIR = "/images/support/accessibility-support";

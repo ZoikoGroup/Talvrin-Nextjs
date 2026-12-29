@@ -39,7 +39,7 @@ export default function TopBar() {
           />
 
           <Link
-            href="/markets/coverage-availability"
+            href="/markets/market-coverage"
             className="hidden items-center gap-1.5 text-white/85 transition-colors hover:text-white sm:inline-flex"
           >
             <Layers
@@ -75,7 +75,7 @@ export default function TopBar() {
           </Link>
 
           <Link
-            href="/connect/contact-sales"
+            href="/company/contact"
             className="inline-flex items-center gap-1.5 text-white/85 transition-colors hover:text-white"
           >
             <Mail className="size-3.5 shrink-0 opacity-90" strokeWidth={1.75} />

@@ -21,7 +21,7 @@ const faqs: Faq[] = [
     question: "How do I contact Talvrin Support?",
     answer:
       "Use Contact Support. This page won't state a channel, schedule or response time until Support Operations has approved it.",
-    link: { label: "Contact Support", href: "/support/contact-support" },
+    link: { label: "Contact Support", href: "/resources/contact-support" },
   },
   {
     question: "How do I report an accessibility problem?",

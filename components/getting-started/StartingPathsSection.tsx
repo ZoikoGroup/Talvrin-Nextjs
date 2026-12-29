@@ -17,7 +17,7 @@ const paths = [
     body: "Move quickly from question to reviewable evidence.",
     emphasis: "Emphasis: Source authority, timing, jurisdiction, version, evidence relationship, reproducibility.",
     linkLabel: "Explore the Platform",
-    href: "/product/platform-overview",
+    href: "/product/overview",
   },
   {
     title: "Research Team",

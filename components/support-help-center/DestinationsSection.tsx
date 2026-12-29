@@ -6,7 +6,7 @@ import { SectionIntro } from "../release-notes/shared";
 import { IMAGE_DIR, NotYetAvailable } from "./shared";
 
 const destinations: { title: string; href?: string }[] = [
-  { title: "Contact Support", href: "/support/contact-support" },
+  { title: "Contact Support", href: "/resources/contact-support" },
   { title: "Account Support" },
   { title: "System Status" },
   { title: "Security Contact" },
