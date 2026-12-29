@@ -1,11 +1,12 @@
 import type { NextConfig } from "next";
 
-// The /request-access -> /connect/request-access redirect is now handled by
-// the web server (Caddy), because static export does not support Next.js redirects().
-
 const nextConfig: NextConfig = {
-  output: "export",
-  images: { unoptimized: true },
+  async redirects() {
+    return [
+      // Request Access moved under /connect; many existing links still use the old URL.
+      { source: "/request-access", destination: "/connect/request-access", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;
