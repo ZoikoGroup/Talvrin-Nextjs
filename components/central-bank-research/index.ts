@@ -1,0 +1,14 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as PathsSection } from "./PathsSection";
+export { default as InstitutionsSection } from "./InstitutionsSection";
+export { default as ProfileSection } from "./ProfileSection";
+export { default as CalendarSection } from "./CalendarSection";
+export { default as DecisionsSection } from "./DecisionsSection";
+export { default as DocumentsSection } from "./DocumentsSection";
+export { default as ToolsSection } from "./ToolsSection";
+export { default as HistorySection } from "./HistorySection";
+export { default as CompareSection } from "./CompareSection";
+export { default as ChangesSection } from "./ChangesSection";
+export { default as CoverageSection } from "./CoverageSection";
+export { default as SummarySection } from "./SummarySection";
+export { default as FaqSection } from "./FaqSection";

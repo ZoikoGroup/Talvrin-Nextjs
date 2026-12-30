@@ -474,7 +474,7 @@ export const megaMenus: Record<string, MegaMenuContent> = {
           },
           {
             title: "Central Bank Research",
-            href: "/central-banks",
+            href: "/research/central-bank-research",
             icon: Bank,
           },
           {
