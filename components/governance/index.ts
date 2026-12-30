@@ -1,0 +1,14 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as EntityIdentitySection } from "./EntityIdentitySection";
+export { default as PrinciplesSection } from "./PrinciplesSection";
+export { default as AccountabilitySection } from "./AccountabilitySection";
+export { default as DecisionAuthoritySection } from "./DecisionAuthoritySection";
+export { default as SourceSeparationSection } from "./SourceSeparationSection";
+export { default as AiGovernanceSection } from "./AiGovernanceSection";
+export { default as DataQuestionsSection } from "./DataQuestionsSection";
+export { default as RiskOversightSection } from "./RiskOversightSection";
+export { default as ComplianceStatementSection } from "./ComplianceStatementSection";
+export { default as ClaimLifecycleSection } from "./ClaimLifecycleSection";
+export { default as ConcernRoutingSection } from "./ConcernRoutingSection";
+export { default as ResourcesDirectorySection } from "./ResourcesDirectorySection";
+export { default as FaqSection } from "./FaqSection";
