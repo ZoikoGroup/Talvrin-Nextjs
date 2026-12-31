@@ -1,0 +1,16 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as ProblemsSection } from "./ProblemsSection";
+export { default as PrinciplesSection } from "./PrinciplesSection";
+export { default as ResearchModelSection } from "./ResearchModelSection";
+export { default as GoodQuestionSection } from "./GoodQuestionSection";
+export { default as SourceVerificationSection } from "./SourceVerificationSection";
+export { default as CompareEdgesSection } from "./CompareEdgesSection";
+export { default as RelationshipsSection } from "./RelationshipsSection";
+export { default as InterpretationSection } from "./InterpretationSection";
+export { default as ResearchViewSection } from "./ResearchViewSection";
+export { default as ReassessmentSection } from "./ReassessmentSection";
+export { default as AiRoleSection } from "./AiRoleSection";
+export { default as GovernedScopeSection } from "./GovernedScopeSection";
+export { default as WalkthroughSection } from "./WalkthroughSection";
+export { default as FaqSection } from "./FaqSection";
+export { default as ClosingCtaSection } from "./ClosingCtaSection";
